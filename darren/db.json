@@ -1,0 +1,12 @@
+{
+  "clues": [
+    { "id": 1, "code": "8391", "type": "real", "text": "Check inside the purple hoodie." },
+    { "id": 2, "code": "1720", "type": "real", "text": "Look under the galaxy projector." },
+    { "id": 3, "code": "4528", "type": "real", "text": "Behind the couch cushions." },
+    { "id": 4, "code": "9901", "type": "real", "text": "Under Darren's pillow." },
+    { "id": 5, "code": "3007", "type": "real", "text": "Inside the fridge door." },
+    { "id": 6, "code": "7712", "type": "real", "text": "Near the shoe rack." },
+    { "id": 7, "code": "6666", "type": "fake" },
+    { "id": 8, "code": "9999", "type": "fake" }
+  ]
+}
