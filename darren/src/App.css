@@ -77,7 +77,7 @@ button:hover {
   75% { transform: translateX(-5px); }
   100% { transform: translateX(0); }
 }
-/* Cover page for Darren's treasure hunt */
+/* Cover page */
 .cover-page {
   height: 100vh;
   display: flex;

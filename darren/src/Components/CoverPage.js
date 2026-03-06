@@ -1,12 +1,17 @@
 import React from "react";
-
+import { useNavigate } from "react-router-dom";
+import '../App.css';
 
 const CoverPage = () => {
+  const navigate = useNavigate();
+  const startHunt = () => {
+    navigate("/clue");
+  }
   return (
     <div className="cover-page">
       <h1>Darren's Treasure Hunt</h1>
       <p>Get ready for psychological hell!</p>
-      <button>Start Hunting</button>
+      <button onClick={startHunt}>Start Hunting</button>
     </div>
   );
 };

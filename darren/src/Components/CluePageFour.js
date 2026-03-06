@@ -1,13 +1,12 @@
 import React from "react";
 import ClueInput from "./ClueInput";
-import './App.css';
+import '../App.css';
 
-const CluePage = () => {
+const CluePageFour = () => {
     return (
         <div>
-
         </div>
     )
 }
 
-export default CluePage;
+export default CluePageFour;

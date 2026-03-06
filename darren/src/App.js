@@ -1,13 +1,14 @@
 import React from 'react';
 import './App.css';
-import CoverPage from './Components/CoverPage';
+import AppRoutes from './Components/Routes';
+import { BrowserRouter } from 'react-router-dom';
 
 function App() {
   return (
     <div className="App">
-      <header>
-        <CoverPage />
-      </header>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
     </div>
   );
 }
