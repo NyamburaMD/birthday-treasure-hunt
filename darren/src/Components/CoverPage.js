@@ -5,7 +5,7 @@ import '../App.css';
 const CoverPage = () => {
   const navigate = useNavigate();
   const startHunt = () => {
-    navigate("/clue");
+    navigate("/clue1");
   }
   return (
     <div className="cover-page">

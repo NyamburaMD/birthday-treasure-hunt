@@ -9,7 +9,7 @@ const ClueInput = ({ correctCode, nextClue, bumClue }) => {
     e.preventDefault();
 
     if (code === correctCode) {
-      navigate(`/clue/${nextClue}`);
+      navigate(nextClue);
     } 
     else if (code === bumClue) {
       navigate("/rickroll");

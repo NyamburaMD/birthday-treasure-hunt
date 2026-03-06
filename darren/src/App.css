@@ -124,3 +124,53 @@ button:hover {
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
   margin-top: 20px;
 }
+
+/*error page*/
+.error-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff4e50, #f9d423);
+  color: #fff;
+  text-align: center;
+}
+/* Clue pages */
+.clue-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.clue-page p {
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 400px;
+}
+
+.end-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ef3823, #fcf825);
+  color: #fff;
+  text-align: center;
+}
+
+/* Last Clue Page */
+.lastClue-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  color: #fff;
+  text-align: center;
+}

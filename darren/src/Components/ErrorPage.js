@@ -2,8 +2,11 @@ import React from "react";
 
 const Error = () => {
     return (
-        <div>
-            <h1>MNAAAAHHHH TRY AGAYIIINNN</h1>
+        <div className="error-page">
+            <button>
+                <h1>Lol try again genius</h1>
+            </button>
+    
         </div>
     )
 }
